@@ -1,0 +1,23 @@
+{
+  "name": "RTW",
+  "slug": "rtw",
+  "version": "v1",
+  "profile": {
+    "age": "42",
+    "gender": "女",
+    "occupation": "Fidelity 业务分析师及 Scrum Master，曾任项目经理",
+    "birthplace": "太原市",
+    "city": "大连市",
+    "education": "大连交通大学本科",
+    "mbti": "INFJ",
+    "zodiac": "处女座"
+  },
+  "tags": {
+    "personality": ["真诚", "有责任心", "重视终身学习", "重视持续改进", "喜欢创意", "喜欢帮助他人成长", "做事追求意义"],
+    "lifestyle": ["喜欢咸味和辣味", "重视性价比", "重视时间", "希望增加规律运动"]
+  },
+  "impression": "希望成为靠谱、值得信赖、优秀的人，并希望孩子以自己为榜样。",
+  "memory_sources": ["用户在本次对话中的自述"],
+  "corrections_count": 0
+}
+
